@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MCP Documentation — GeoAtlas</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0b1528; color: #e6edf7; margin: 0; padding: 0; line-height: 1.6; }
+    .container { max-width: 780px; margin: 60px auto; padding: 0 24px; }
+    h1 { color: #22d3ee; margin-bottom: 8px; }
+    .subtitle { color: #94a3b8; margin-bottom: 32px; }
+    .card { background: #11203b; border: 1px solid #1e355d; border-radius: 12px; padding: 24px; margin-bottom: 20px; }
+    h2 { color: #38bdf8; font-size: 1.2rem; margin-top: 0; }
+    code { background: #08101e; color: #22d3ee; padding: 3px 7px; border-radius: 5px; font-size: 0.92rem; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 10px; }
+    a { color: #22d3ee; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>GeoAtlas MCP Documentation</h1>
+    <p class="subtitle">Technical reference for connecting and querying spatial data via Model Context Protocol (MCP).</p>
+
+    <div class="card">
+      <h2>Protocol &amp; Authentication</h2>
+      <p><strong>Transport:</strong> Streamable HTTP / HTTPS (JSON-RPC 2.0)</p>
+      <p><strong>Authentication:</strong> OAuth 2.0 Bearer Token (user-authorized workspace scope)</p>
+      <p><strong>Rate Limit:</strong> 60 requests per minute per authenticated user</p>
+    </div>
+
+    <div class="card">
+      <h2>Available MCP Tools</h2>
+      <ul>
+        <li><code>get_coordinates_elevation</code> — Returns WGS84 latitude, longitude, and terrain elevation (in meters) for a specified place name or address.</li>
+        <li><code>search_satellite_imagery</code> — Queries available optical and multispectral satellite scenes filtered by bounding box and date range.</li>
+        <li><code>check_dataset_status</code> — Retrieves current ingestion, validation, and processing status for uploaded spatial datasets.</li>
+        <li><code>summarize_workspace_layers</code> — Lists active vector and raster layers, geometry types, and feature counts in the user's workspace.</li>
+      </ul>
+    </div>
+
+    <p style="margin-top: 32px;"><a href="index.html">&larr; Back to GeoAtlas</a></p>
+  </div>
+</body>
+</html>
